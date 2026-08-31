@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science student passionate about software development, with a goal to become a proficient Full Stack Developer. Skilled in Python, TypeScript, React, Django, and DevOps tools. Eager to create scalable web applications from frontend to backend.<br>
+Computer Science student passionate about software development, with a goal to become a proficient Full Stack Developer. Skilled in .NET, TypeScript, React, Angular, and DevOps tools. Eager to create scalable web applications from frontend to backend.<br>
 
 
 ## 🌐 Socials:
