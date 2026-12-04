@@ -2,6 +2,7 @@
 <div align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=C39140&background=5B94FF00&center=true&vCenter=true&random=true&width=435&height=82&lines=Fullstack+Developer;UI%2FUX+Designer;Guy+who+never+gives+up" alt="Typing SVG" /></a>
 </div>
+
 # 💫 About Me:
 Computer Science student passionate about software development, with a goal to become a proficient Full Stack Developer. Skilled in .NET, TypeScript, React, and DevOps tools. Eager to create scalable web applications from frontend to backend.<br>
 
