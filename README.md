@@ -14,7 +14,7 @@ Passionate about Full Stack Development, e-commerce solutions, and building mode
 Focused on writing clean, maintainable code, solving real-world problems, and delivering high-quality solutions quickly and efficiently. Always eager to learn new technologies, take on challenges, and turn ideas into functional products.
 <br>
 
-## 🌐 Socials:
+# 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kacper0123456789) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kacper-petelicki) 
 
 # 💻 Tech Stack:
