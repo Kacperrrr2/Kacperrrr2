@@ -2,10 +2,14 @@
 <div align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=C39140&background=5B94FF00&center=true&vCenter=true&random=true&width=435&height=82&lines=Fullstack+Developer;UI%2FUX+Designer;Guy+who+never+gives+up" alt="Typing SVG" /></a>
 </div>
+💫 About Me
 
-# 💫 About Me:
-Computer Science student passionate about software development, with a goal to become a proficient Full Stack Developer. Skilled in .NET, TypeScript, React, and DevOps tools. Eager to create scalable web applications from frontend to backend.<br>
+Computer Science student at Wrocław University of Science and Technology with a background in Software Development. Experienced in working with React, JavaScript, TypeScript, MERN stack, .NET, C++, and Java, with additional knowledge of UI/UX design using Figma.
 
+Passionate about Full Stack Development, e-commerce solutions, and building modern, scalable web applications. Interested in backend development, API integration, automation, and DevOps.
+
+Focused on writing clean, maintainable code, solving real-world problems, and delivering high-quality solutions quickly and efficiently. Always eager to learn new technologies, take on challenges, and turn ideas into functional products.
+<br>
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kacper0123456789) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kacper-petelicki) 
