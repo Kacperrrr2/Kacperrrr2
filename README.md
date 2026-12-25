@@ -1,6 +1,6 @@
 # Hi, I'm Kacperrrr2 👋
 <div align="center">
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7B136&width=435&lines=Fullstack+developer;UI%2FUX+Designer;uilding+Solutions.+Delivering+Fast.)](https://git.io/typing-svg)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7B136&width=435&lines=Fullstack+developer;UI%2FUX+Designer;uilding+Solutions.+Delivering+Fast." alt="Typing SVG" /></a>
 </div>
 
 # 💫 About Me:
