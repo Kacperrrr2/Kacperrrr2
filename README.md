@@ -7,7 +7,7 @@
 
 Computer Science student at Wrocław University of Science and Technology with a background in Software Development. Experienced in working with React, JavaScript, TypeScript, MERN stack, .NET, C++, and Java, with additional knowledge of UI/UX design using Figma.
 
-Passionate about Full Stack Development, e-commerce solutions, and building modern, scalable web applications. Interested in backend development, API integration, automation, and DevOps.
+Passionate about Full Stack Development, e-commerce solutions, and building modern, scalable web applications. Interested in backend development, API integration, automation, ERP CRM .
 
 Focused on writing clean, maintainable code, solving real-world problems, and delivering high-quality solutions quickly and efficiently. Always eager to learn new technologies, take on challenges, and turn ideas into functional products.
 <br>
