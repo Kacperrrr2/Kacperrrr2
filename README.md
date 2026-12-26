@@ -22,9 +22,17 @@ Focused on writing clean, maintainable code, solving real-world problems, and de
 <br>
 
 # 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-%231769FF.svg?logo=behance&logoColor=white)](https://www.behance.net/kacperpetelicki)
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kacper0123456789) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kacper-petelicki) 
+<div align="center">
+  <a href="https://www.behance.net/kacperpetelicki">
+    <img src="https://img.shields.io/badge/Behance-%231769FF.svg?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
+  </a>
+  <a href="https://discord.gg/kacper0123456789">
+    <img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://linkedin.com/in/kacper-petelicki">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</div>
 
 # 💻 Tech Stack:
 ![.NET](https://img.shields.io/badge/donet-a08021?style=for-the-badge&logo=dotnet&logoColor=ffcd34)
