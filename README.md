@@ -1,8 +1,13 @@
-# Hi, I'm Kacperrrr2 👋
 <div align="center">
+
+# Hi, I'm Kacperrrr2 👋
+
+## Building web apps from design to deployment 🎯
+
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7B136&center=true&vCenter=true&width=435&lines=Fullstack+developer;UI%2FUX+Designer;Building+Solutions.+Delivering+Fast." alt="Typing SVG" />
   </a>
+
 </div>
 
 # 💫 About Me:
