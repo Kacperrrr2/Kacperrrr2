@@ -14,6 +14,13 @@ Passionate about Full Stack Development, e-commerce solutions, and building mode
 Focused on writing clean, maintainable code, solving real-world problems, and delivering high-quality solutions quickly and efficiently. Always eager to learn new technologies, take on challenges, and turn ideas into functional products.
 <br>
 
+## 📌 Featured Projects
+
+- **[Testownik](https://github.com/Solvro/web-testownik)** — Full-stack quiz application built with Next.js, TypeScript and a custom design system, for KN Solvro ([live](https://testownik.solvro.pl/))
+- **[MIMI Print Studio](https://github.com/sb-mapilis/mimis-shop)** — A lightweight TypeScript e-commerce starter for a Polish custom-printing business.([live](https://mimis-shop.pages.dev/))
+- **[Neuron Foundation](https://neuronfoundation.com/)** — Website for a Polish nonprofit that empowers young people through volunteering, Erasmus+ exchanges and educational projects
+<br>
+
 # 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kacper0123456789) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kacper-petelicki) 
 
