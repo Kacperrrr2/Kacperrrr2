@@ -14,7 +14,7 @@ Passionate about Full Stack Development, e-commerce solutions, and building mode
 Focused on writing clean, maintainable code, solving real-world problems, and delivering high-quality solutions quickly and efficiently. Always eager to learn new technologies, take on challenges, and turn ideas into functional products.
 <br>
 
-## 📌 Featured Projects
+# 📌 Featured Projects
 
 - **[Testownik](https://github.com/Solvro/web-testownik)** — Full-stack quiz application built with Next.js, TypeScript and a custom design system, for KN Solvro ([live](https://testownik.solvro.pl/))
 - **[MIMI Print Studio](https://github.com/sb-mapilis/mimis-shop)** — A lightweight TypeScript e-commerce starter for a Polish custom-printing business.([live](https://mimis-shop.pages.dev/))
