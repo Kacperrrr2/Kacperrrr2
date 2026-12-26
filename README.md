@@ -30,7 +30,7 @@ Focused on writing clean, maintainable code, solving real-world problems, and de
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
-<br>
+
 
 
 
