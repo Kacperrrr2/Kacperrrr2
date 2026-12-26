@@ -22,7 +22,9 @@ Focused on writing clean, maintainable code, solving real-world problems, and de
 <br>
 
 # 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kacper0123456789) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kacper-petelicki) 
+[![Behance](https://img.shields.io/badge/Behance-%231769FF.svg?logo=behance&logoColor=white)](https://www.behance.net/kacperpetelicki)
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kacper0123456789) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kacper-petelicki) 
 
 # 💻 Tech Stack:
 ![.NET](https://img.shields.io/badge/donet-a08021?style=for-the-badge&logo=dotnet&logoColor=ffcd34)
